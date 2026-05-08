@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>戦国英傑伝</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- タイトル画面 -->
+  <div id="screen-title" class="screen active">
+    <div class="title-bg">
+      <div class="title-deco">◆ ◆ ◆</div>
+      <h1 class="title-text">戦国英傑伝</h1>
+      <p class="title-sub">〜天下統一への道〜</p>
+      <div class="title-deco">◆ ◆ ◆</div>
+      <button class="btn-main" id="btn-start">ゲームスタート</button>
+    </div>
+  </div>
+
+  <!-- ホーム画面 -->
+  <div id="screen-home" class="screen">
+    <div class="home-wrap">
+      <div class="home-hud">
+        <div class="home-hud-l">
+          <div class="home-avatar">将</div>
+          <div>
+            <div class="home-playername">将軍</div>
+            <div class="home-power">戦力 <span id="home-power">--</span></div>
+          </div>
+        </div>
+        <div class="home-hud-r">
+          <span class="home-res">💰 <span id="home-gold-val">0</span> 両</span>
+        </div>
+      </div>
+      <div class="home-stage" id="home-stage"></div>
+      <div class="home-ticker">◆ 天下統一への道は遠く、しかし英傑の志は折れない。いざ、出陣！ ◆</div>
+      <div class="home-nav">
+        <button class="home-nav-btn" id="btn-home-map">
+          <div class="home-nav-icon">⚔</div>
+          <div class="home-nav-lbl">出陣</div>
+        </button>
+        <button class="home-nav-btn" id="btn-home-shop">
+          <div class="home-nav-icon">🏪</div>
+          <div class="home-nav-lbl">市場</div>
+        </button>
+        <button class="home-nav-btn" id="btn-home-title">
+          <div class="home-nav-icon">🏠</div>
+          <div class="home-nav-lbl">タイトル</div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- マップ画面 -->
+  <div id="screen-map" class="screen">
+    <div class="map-container">
+      <div class="map-header">
+        <button class="map-back-btn" id="btn-map-home">◀ 本陣</button>
+        <h2 id="map-location-name">現在地：清洲城</h2>
+        <div class="party-status" id="party-status"></div>
+      </div>
+      <div class="map-area">
+        <div class="map-visual" id="map-visual"></div>
+        <div class="map-actions">
+          <div class="story-box" id="story-box"></div>
+          <div class="map-buttons" id="map-buttons"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- バトル画面 -->
+  <div id="screen-battle" class="screen">
+    <div class="bf-wrap">
+      <!-- 戦場フィールド -->
+      <div class="bf-field" id="bf-field">
+        <div class="bf-sky"></div>
+        <div class="bf-bg-mountains">
+          <div class="bgmt bgmt1"></div>
+          <div class="bgmt bgmt2"></div>
+          <div class="bgmt bgmt3"></div>
+        </div>
+        <div class="bf-ground">
+          <div class="bf-party-side" id="bf-party"></div>
+          <div class="bf-enemy-side" id="bf-enemy"></div>
+        </div>
+      </div>
+      <!-- バトルログ -->
+      <div class="bf-log" id="battle-log"></div>
+      <!-- 下部スキルバー -->
+      <div class="bf-bottom">
+        <div class="bf-char-label" id="bf-char-name">行動: 織田信長</div>
+        <div class="bf-skills" id="battle-commands"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ショップ画面 -->
+  <div id="screen-shop" class="screen">
+    <div class="shop-container">
+      <h2>市場</h2>
+      <div class="shop-gold" id="shop-gold"></div>
+      <div class="shop-items" id="shop-items"></div>
+      <button class="btn-sub" id="btn-shop-close">市場を出る</button>
+    </div>
+  </div>
+
+  <!-- ゲームオーバー画面 -->
+  <div id="screen-gameover" class="screen">
+    <div class="gameover-container">
+      <h2>敗北…</h2>
+      <p>武将たちは力尽きた</p>
+      <button class="btn-main" id="btn-retry">再挑戦</button>
+    </div>
+  </div>
+
+  <!-- エンディング画面 -->
+  <div id="screen-ending" class="screen">
+    <div class="ending-container">
+      <h2>天下統一！</h2>
+      <p id="ending-text"></p>
+      <button class="btn-main" id="btn-ending-title">タイトルへ</button>
+    </div>
+  </div>
+
+  <script src="js/sprites.js"></script>
+  <script src="js/characters.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/battle.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
